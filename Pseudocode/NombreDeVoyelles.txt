@@ -1,0 +1,35 @@
+Programme: Compter le nombre de voyelles : aeiou
+
+Chaine phrase
+Chaine voyelle = "aeiou"
+Entier nombreDeVoyelle = 0
+
+Afficher ("Entrez une phrase")
+phrase = lireClavier()
+
+Pour (Entier i = 0; i < phrase.longueur; ++i)
+	Pour (Entier j = 0 ; j < voyelle.longueur ; j++)
+	
+		Si (phrase[i] == voyelle[j])
+			alors
+				nombreDeVoyelle++
+		Fin-si
+		
+	Fin-pour
+	
+Fin-pour
+
+Afficher("Le nombre de voyelles est : " + nombreDeVoyelle)
+
+Afficher ("Terminé")
+
+---------------------------------------------------------------------------------
+Jeu de valeurs de test
+
+phrase:					Résultat attendu
+	bonjour les amis	6
+	BONJOUR LES AMIS	6
+	a					1
+	b					0
+	Bnjr ls ms			0
+	<vide>				0

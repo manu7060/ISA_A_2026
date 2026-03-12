@@ -1,0 +1,17 @@
+
+Entier cote
+Entier surface
+
+Afficher ("Entrer la valeur du côté ou 0 pour sortir")
+cote = lireClavier()
+
+Tant que (cote > 0)
+	surface = cote * cote
+	Afficher ("la surface du carré est : " + surface)
+
+	Afficher ("Entrer la valeur du côté ou 0 pour sortir")
+	cote = lireClavier()
+
+Fin tant-que
+
+Afficher ("terminé")

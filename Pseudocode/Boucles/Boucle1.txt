@@ -1,0 +1,7 @@
+Entier r = 1000;
+
+Pour (Entier u=6; u<20; ++u)
+		Afficher ("La puissance d'une réistance de 1kOhms " + (u*u/r) )
+fin pour
+
+Afficher ("Terminé")

@@ -1,0 +1,31 @@
+Exemple
+Faire un programme qui demande à l'utilisateur s'il veux calaculer le total d'une liste de course
+
+Flottant total = 0
+Flottant article
+Entier nombreArticle
+
+Afficher ("Combien d'articles avez-vous? ")
+nombreArticle = lireClavier()
+
+Tant Que (nombreArticle < 0)
+	Afficher ("Enter un nombre d'article supérieur à 0")
+	Afficher ("Combien d'articles avez-vous? ")
+	nombreArticle = lireClavier()
+Fin tant-que 
+
+Faire
+	Afficher ("Entrez le montant de l'article : ")
+	article = lireClavier()
+	Tant Que (article < 0)
+		Afficher ("Entrez un montant supérieur à 0")
+		Afficher ("Entrez le montant de l'article : ")
+		article = lireClavier()
+	Fin Tant que
+	Total = Total + article
+	--nombreArticle
+Tant que (nombreArticle > 0)
+
+Afficher ("Le total des article est de : " + total)
+
+Afficher ("Terminé")

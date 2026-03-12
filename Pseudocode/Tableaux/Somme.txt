@@ -1,0 +1,18 @@
+Calculer la somme des éléments du tableau
+
+	Entier somme = 0
+	Flottant moyenne
+	
+	Pour (Entier i=0; i < tab.longueur; ++i)
+		somme = somme + tab[i]
+	Fin pour
+	
+	Afficher ("La somme des élements du tableau est : " + somme)
+
+
+Calculer la moyenne des éléments du tableau
+
+	moyenne = somme / tab.longueur
+	Afficher ("La moyenne est : " + moyenne)
+
+	Afficher ("Terminé")

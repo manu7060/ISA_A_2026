@@ -1,0 +1,46 @@
+Programme Datalogger
+
+Entier typeCapteur
+Entier valeurDigitale
+Flotat valeurMesure
+
+Faire
+	Afficher ("Entrez le numéro de capteur")
+	Afficher ("1. Capteur de température)
+	Afficher ("2. Capteur de pression")
+	Afficher ("3. Capteur de débit")
+	Afficher ("9. Sortir")
+	typeCapteur = lireClavier()
+ 
+	Choisir (typeCapteur)
+		cas 1:
+			Afficher ("Entrez la valeur digitale du capteur de température :")
+			valeurDigitale = lireClavier()
+			valeurMesure = valeurDigitale * 1.5
+			Afficher("La valeur de la mesure du capteur de température est de : " + valeurMesure)
+			Sortir
+		cas 2:
+			Afficher ("Entrez la valeur digitale du capteur de pression:")
+			valeurDigitale = lireClavier()
+			valeurMesure = valeurDigitale * 2.25
+			Afficher("La valeur de la mesure du capteur de pression est de : " + valeurMesure) 
+			Sortir
+		cas 3:
+			Afficher ("Entrez la valeur digitale du capteur de débit :")
+			valeurDigitale = lireClavier()
+			valeurMesure = valeurDigitale * 0.75
+			Afficher("La valeur de la mesure du capteur de débit est de : " + valeurMesure) 
+			Sortir
+		Defaut:
+			Si(typeCapteur != 9)
+				Alors
+					Afficher("Erreur de choix")
+				Sinon
+					Afficher ("Au revoir")
+			Fin-si
+	Fin-Choisir
+Tant que (typeCapteur ! 9)
+
+Afficher ("Terminé")
+
+Fin programme

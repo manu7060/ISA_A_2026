@@ -1,0 +1,36 @@
+Programme JHMS
+
+Entier nombreSeconde
+Entier jour, heure, minute, seconde
+
+Afficher ("Entrez le nombre de seconde:")
+nombreSeconde = lireClavier()
+
+Si (nombreSeconde > 0)
+	Alors
+		jour = nombreSeconde / 86400
+		reste = nombreSeconde - (Jour * 86400)
+		
+		heure = reste / 3600
+		reste = reste - (Heure * 3600)
+		
+		minute = reste / 60
+		reste = reste - (minute * 60)
+		
+		seconde = reste
+		Afficher (jour + " jours, " + heure + " heures,  " + minute + " minutes, " + seconde + " secondes")
+	Sinon
+		Afficher ("Le nombre de secodes doit être positif")
+Fin-Si
+
+-------------------
+Jeu de valeurs de test
+
+nombreSeconde	Affichage
+-1				Le nombre de secondes doit être positif
+0				Le nombre de secondes doit être positif
+3667			O jours, 1 heures, 1 minutes, 7 secondes
+
+
+
+
